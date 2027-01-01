@@ -8,7 +8,7 @@
         "@deck.gl/core": "^9.4.2",
         "@deck.gl/layers": "^9.4.2",
         "@deck.gl/react": "^9.4.2",
-        "@deck.gl/widgets": "^9.4.2",
+        "@deck.gl/widgets": "^10.0.0",
         "clsx": "^2.1.1",
         "maplibre-gl": "^6.20.0",
         "react": "^19.3.1",
@@ -55,7 +55,7 @@
 
     "@deck.gl/react": ["@deck.gl/react@9.4.2", "", { "peerDependencies": { "@deck.gl/core": "~9.4.0", "@deck.gl/widgets": "~9.4.0", "react": ">=16.3.0", "react-dom": ">=16.3.0" } }, "sha512-rP3tdqH1NGYDUxAvv00yGGXAMBJR0eZyq/wKwJd9BWw7FsaSKquwkE1ZCiuj/+igEl7+qjJ5e95WV2gYEUMmbA=="],
 
-    "@deck.gl/widgets": ["@deck.gl/widgets@9.4.2", "", { "dependencies": { "@floating-ui/dom": "^1.7.5", "preact": "^10.17.0" }, "peerDependencies": { "@deck.gl/core": "~9.4.0", "@luma.gl/core": "~9.4.0" } }, "sha512-dzWlndae1tMaghn3NQlgC3qRXgobNZZVcn91PquXr4Q6NwedMh+XYEPCR2RybOFgsZwmX0EbR0L6Xlw/bmvsEA=="],
+    "@deck.gl/widgets": ["@deck.gl/widgets@10.0.0", "", { "dependencies": { "@floating-ui/dom": "^1.7.5", "preact": "^10.17.0", "probe.gl": "~5.0.0" }, "peerDependencies": { "@deck.gl/core": "~10.0.0", "@luma.gl/core": "~10.0.7" } }, "sha512-P1HCkwmj5THTQDnStQGHrKT3Jut37pHdIKiS3XebcJHISo4BU83Ln0c9Ag6B+uNgGIJlFT57h+T1s99rpUeOig=="],
 
     "@floating-ui/core": ["@floating-ui/core@1.8.0", "", { "dependencies": { "@floating-ui/utils": "^0.2.12" } }, "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ=="],
 
@@ -360,6 +360,8 @@
     "potpack": ["potpack@2.1.0", "", {}, "sha512-pcaShQc1Shq0y+E7GqJqvZj8DTthWV1KeHGdi0Z6IAin2Oi3JnLCOfwnCo84qc+HAp52wT9nK9H7FAJp5a44GQ=="],
 
     "preact": ["preact@10.29.8", "", { "peerDependencies": { "preact-render-to-string": ">=5" }, "optionalPeers": ["preact-render-to-string"] }, "sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q=="],
+
+    "probe.gl": ["probe.gl@5.0.0", "", {}, "sha512-pFTQNV9cVPL6pT6w85WBvCQKwWMzO+v8j3Drw80uITeB1xuJ+S4vLQPvA26o6vV+qgfdIlRmy1i7rcPS/SG8oQ=="],
 
     "protocol-buffers-schema": ["protocol-buffers-schema@3.6.1", "", {}, "sha512-VG2K63Igkiv9p76tk1lilczEK1cT+kCjKtkdhw1dQZV3k3IXJbd3o6Ho8b9zJZaHSnT2hKe4I+ObmX9w6m5SmQ=="],
 
