@@ -14,7 +14,7 @@
   "dependencies": {
     "@deck.gl/core": "^9.4.2",
     "@deck.gl/layers": "^9.4.2",
-    "@deck.gl/react": "^9.4.2",
+    "@deck.gl/react": "^10.0.0",
     "@deck.gl/widgets": "^9.4.2",
     "clsx": "^2.1.1",
     "maplibre-gl": "^6.20.0",
